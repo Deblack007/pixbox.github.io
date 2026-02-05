@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixign - Logo & Branding Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Pixign</h1>
+    <p>Strategic Logo & Brand Identity Designer</p>
+    <div class="buttons">
+      <a href="https://wa.me/YOUR_NUMBER" class="btn">Start a Project</a>
+      <a href="#portfolio" class="btn secondary">View Work</a>
+    </div>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="project1.jpg" alt="Project 1">
+        <h3>Brand A</h3>
+      </div>
+      <div class="project">
+        <img src="project2.jpg" alt="Project 2">
+        <h3>Brand B</h3>
+      </div>
+      <div class="project">
+        <img src="project3.jpg" alt="Project 3">
+        <h3>Brand C</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <ul>
+      <li>Logo Design</li>
+      <li>Brand Identity</li>
+      <li>Brand Guidelines</li>
+      <li>Visual Systems</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your@email.com</p>
+    <div class="contact-buttons">
+      <a href="https://wa.me/YOUR_NUMBER" class="btn">WhatsApp</a>
+      <a href="mailto:your@email.com" class="btn secondary">Email</a>
+      <a href="https://forms.gle/YOUR_FORM_LINK" class="btn tertiary">Project Brief</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Pixign. All rights reserved.</p>
+  </footer>
+</body>
+</html>
